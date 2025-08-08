@@ -1,0 +1,119 @@
+Volatility 3 Framework 2.26.0
+
+PID	Process	Args
+
+4	System	-
+108	Registry	-
+324	smss.exe	\SystemRoot\System32\smss.exe
+444	csrss.exe	%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16
+528	wininit.exe	-
+536	csrss.exe	%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16
+604	winlogon.exe	winlogon.exe
+680	services.exe	C:\Windows\system32\services.exe
+700	lsass.exe	C:\Windows\system32\lsass.exe
+824	svchost.exe	C:\Windows\system32\svchost.exe -k DcomLaunch -p
+852	fontdrvhost.ex	-
+860	fontdrvhost.ex	-
+944	svchost.exe	C:\Windows\system32\svchost.exe -k RPCSS -p
+380	dwm.exe	"dwm.exe"
+408	svchost.exe	C:\Windows\System32\svchost.exe -k NetworkService
+780	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p
+1032	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted
+1040	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p
+1044	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+1080	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+1396	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork -p
+1576	svchost.exe	C:\Windows\System32\svchost.exe -k NetworkService -p
+1708	MemCompression	-
+1840	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs
+1972	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+1480	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+348	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p
+1756	svchost.exe	C:\Windows\System32\svchost.exe -k NetworkService -p
+2036	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNoNetworkFirewall -p
+2248	svchost.exe	C:\Windows\system32\svchost.exe -k appmodel -p
+2272	spoolsv.exe	C:\Windows\System32\spoolsv.exe
+2552	svchost.exe	C:\Windows\system32\svchost.exe -k NetworkServiceNetworkRestricted -p
+2648	svchost.exe	C:\Windows\System32\svchost.exe -k utcsvc -p
+2732	VGAuthService.	-
+2744	vm3dservice.ex	-
+2788	vmtoolsd.exe	"C:\Program Files\VMware\VMware Tools\vmtoolsd.exe"
+2892	vm3dservice.ex	-
+2984	WmiPrvSE.exe	C:\Windows\system32\wbem\wmiprvse.exe
+3168	dllhost.exe	C:\Windows\system32\dllhost.exe /Processid:{02D4B3F1-FD88-11D1-960D-00805FC79235}
+3524	msdtc.exe	-
+3972	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceAndNoImpersonation -p
+3624	MicrosoftEdgeU	-
+3984	SgrmBroker.exe	C:\Windows\system32\SgrmBroker.exe
+3152	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService
+1636	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+1104	SearchIndexer.	C:\Windows\system32\SearchIndexer.exe /Embedding
+3756	sihost.exe	sihost.exe
+3132	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup
+3404	taskhostw.exe	taskhostw.exe {222A245B-E637-4AE9-A93F-A59CA119A75E}
+3116	ctfmon.exe	"ctfmon.exe"
+1868	userinit.exe	-
+3144	explorer.exe	C:\Windows\Explorer.EXE
+2888	svchost.exe	C:\Windows\system32\svchost.exe -k ClipboardSvcGroup -p
+2880	StartMenuExper	"C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe" -ServerName:App.AppXywbrabmsek0gm3tkwpr5kwzbs55tkqay.mca
+2264	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+4108	SearchApp.exe	-
+4332	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+4984	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+1500	SecurityHealth	"C:\Windows\System32\SecurityHealthSystray.exe" 
+4124	SecurityHealth	C:\Windows\system32\SecurityHealthService.exe
+4528	vmtoolsd.exe	"C:\Program Files\VMware\VMware Tools\vmtoolsd.exe" -n vmusr
+2672	OneDrive.exe	"C:\Users\IEUser\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background
+5284	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
+5320	msedge.exe	-
+5484	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=gpu-process --gpu-preferences=UAAAAAAAAADgAAAMAAAAAAAAAAAAAAAAAABgAAEAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAEAAAAAAAAAAIAAAAAAAAAAgAAAAAAAAA --field-trial-handle=1792,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=1956 /prefetch:2
+5492	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --field-trial-handle=2268,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=2144 /prefetch:3
+5680	msedge.exe	-
+5148	SystemSettings	-
+5800	ApplicationFra	C:\Windows\system32\ApplicationFrameHost.exe -Embedding
+5056	UserOOBEBroker	C:\Windows\System32\oobe\UserOOBEBroker.exe -Embedding
+5508	ShellExperienc	"C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe" -ServerName:App.AppXtk181tbxbce2qsex02s8tw7hfxa9xb3t.mca
+844	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+196	HxOutlook.exe	"C:\Program Files\WindowsApps\microsoft.windowscommunicationsapps_16005.14326.22041.0_x64__8wekyb3d8bbwe\HxOutlook.exe" -ServerName:microsoft.windowslive.mail.AppXfbjsbkxvprcgqg6q4c9jfr0pn3kv9x5s.mca
+5912	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+5196	HxTsr.exe	"C:\Program Files\WindowsApps\microsoft.windowscommunicationsapps_16005.14326.22041.0_x64__8wekyb3d8bbwe\HxTsr.exe" -ServerName:Hx.IPC.Server
+4224	HxAccounts.exe	"C:\Program Files\WindowsApps\microsoft.windowscommunicationsapps_16005.14326.22041.0_x64__8wekyb3d8bbwe\HxAccounts.exe" -ServerName:microsoft.windowslive.manageaccounts.AppXdbf3yp5apt3t7q877db3gnz5zqpf71zj.mca
+4348	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=27 --time-ticks-at-unix-epoch=-1725547810964548 --launch-time-ticks=2347430581 --field-trial-handle=5304,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=6032 /prefetch:1
+6224	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=28 --time-ticks-at-unix-epoch=-1725547810964548 --launch-time-ticks=2348775092 --field-trial-handle=4976,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=4752 /prefetch:1
+6368	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=30 --time-ticks-at-unix-epoch=-1725547810964548 --launch-time-ticks=2350478392 --field-trial-handle=6548,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=6536 /prefetch:1
+6496	TextInputHost.	"C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\InputApp\TextInputHost.exe" -ServerName:InputApp.AppX9jnwykgrccxc8by3hsrsh07r423xzvav.mca
+6648	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=32 --time-ticks-at-unix-epoch=-1725547810964548 --launch-time-ticks=2354100089 --field-trial-handle=7128,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=7136 /prefetch:1
+6824	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=audio --field-trial-handle=6976,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=7032 /prefetch:8
+7136	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=38 --time-ticks-at-unix-epoch=-1725547810964548 --launch-time-ticks=2361447750 --field-trial-handle=7820,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=7904 /prefetch:1
+7468	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=edge_search_indexer.mojom.SearchIndexerInterfaceBroker --lang=en-US --service-sandbox-type=search_indexer --message-loop-type-ui --field-trial-handle=5856,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=5972 /prefetch:8
+8144	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=60 --time-ticks-at-unix-epoch=-1725547810964548 --launch-time-ticks=2417874872 --field-trial-handle=7380,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=4360 /prefetch:1
+7200	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=64 --time-ticks-at-unix-epoch=-1725547810964548 --launch-time-ticks=2450635941 --field-trial-handle=4924,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=6568 /prefetch:1
+7332	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=72 --time-ticks-at-unix-epoch=-1725547810964548 --launch-time-ticks=2572443224 --field-trial-handle=7596,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=4812 /prefetch:1
+7948	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=73 --time-ticks-at-unix-epoch=-1725547810964548 --launch-time-ticks=2575694566 --field-trial-handle=5180,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=7836 /prefetch:1
+3048	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=74 --time-ticks-at-unix-epoch=-1725547810964548 --launch-time-ticks=2583359149 --field-trial-handle=7788,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=5248 /prefetch:1
+7096	msedge.exe	-
+5236	svchost.exe	C:\Windows\system32\svchost.exe -k wsappx -p
+4996	svchost.exe	C:\Windows\System32\svchost.exe -k netsvcs -p
+6620	smartscreen.ex	C:\Windows\System32\smartscreen.exe -Embedding
+116	EXCEL.EXE	"C:\Program Files\Microsoft Office\Office15\EXCEL.EXE" 
+8100	dllhost.exe	C:\Windows\system32\DllHost.exe /Processid:{973D20D7-562D-44B9-B70B-5A0F49CCDF3F}
+2436	sppsvc.exe	C:\Windows\system32\sppsvc.exe
+7092	PaintStudio.Vi	-
+1452	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+1632	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=103 --time-ticks-at-unix-epoch=-1725547810964548 --launch-time-ticks=4004216742 --field-trial-handle=7660,i,5007171565683696459,11425897997623373051,262144 --variations-seed-version --mojo-platform-channel-handle=9840 /prefetch:1
+8076	3DViewer.exe	"C:\Program Files\WindowsApps\Microsoft.Microsoft3DViewer_7.2407.16012.0_x64__8wekyb3d8bbwe\3DViewer.exe" -ServerName:Microsoft.Microsoft3DViewer.AppXee4wbwh7vy3ejyrqsebr3ybk1vd6bkyn.mca
+4364	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+7704	audiodg.exe	C:\Windows\system32\AUDIODG.EXE 0x464
+7676	View3D.Resourc	"C:\Program Files\WindowsApps\Microsoft.Microsoft3DViewer_7.2407.16012.0_x64__8wekyb3d8bbwe\View3D.ResourceResolver.exe" /InvokerPRAID: Microsoft.Microsoft3DViewer
+3120	mmc.exe	"C:\Windows\system32\mmc.exe" "C:\Users\IEUser\AppData\Local\Temp\MicrosoftEdgeDownloads\91617dd3-f62f-4c28-ba7d-8769251040b3\family_image.msc" 
+7736	dllhost.exe	C:\Windows\system32\dllhost.exe /Processid:{F4479327-EA04-4D6F-9640-92FCB5EBFF1F}
+7508	FIRSTRUN.EXE	"C:\Program Files\Microsoft Office\Office15\FIRSTRUN.EXE" /ProgId ProPlusVolume
+960	SppExtComObj.E	C:\Windows\system32\SppExtComObj.exe -Embedding
+4488	svchost.exe	C:\Windows\system32\svchost.exe -k BthAppGroup -p
+4732	taskhostw.exe	taskhostw.exe
+8608	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+8664	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+8900	SearchProtocol	"C:\Windows\system32\SearchProtocolHost.exe" Global\UsGthrFltPipeMssGthrPipe4_ Global\UsGthrCtrlFltPipeMssGthrPipe4 1 -2147483646 "Software\Microsoft\Windows Search" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT; MS Search 4.0 Robot)" "C:\ProgramData\Microsoft\Search\Data\Temp\usgthrsvc" "DownLevelDaemon" 
+8928	SearchFilterHo	"C:\Windows\system32\SearchFilterHost.exe" 0 812 816 824 8192 820 796 
+9116	DumpIt.exe	"C:\Users\IEUser\Desktop\DumpIt.exe" 
+9128	conhost.exe	\??\C:\Windows\system32\conhost.exe 0x4

@@ -1,0 +1,5 @@
+Volatility 3 Framework 2.26.0
+
+PID	PPID	ImageFileName	Offset(V)	Threads	Handles	SessionId	Wow64	CreateTime	ExitTime	File output
+
+3120	3144	mmc.exe	0xa78511394080	14	-	1	False	2024-09-05 15:58:11.000000 UTC	N/A	Disabled
